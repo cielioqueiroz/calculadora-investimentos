@@ -1,89 +1,89 @@
 {
-  "updatedAt": 1796313030618,
+  "updatedAt": 1796322179336,
   "quotes": [
     {
       "symbol": "^BVSP",
       "name": "Ibovespa",
-      "price": 171582.6,
+      "price": 170910.3,
       "currency": "BRL",
-      "changePercent": -0.6
+      "changePercent": -0.99
     },
     {
       "symbol": "PETR4",
       "name": "Petrobras",
-      "price": 41.07,
+      "price": 41.22,
       "currency": "BRL",
-      "changePercent": -1.77
+      "changePercent": -1.41
     },
     {
       "symbol": "VALE3",
       "name": "Vale",
-      "price": 57.71,
+      "price": 57.67,
       "currency": "BRL",
-      "changePercent": 0.8
+      "changePercent": 0.73
     },
     {
       "symbol": "ITUB4",
       "name": "Itaú",
-      "price": 40.7,
+      "price": 40.56,
       "currency": "BRL",
-      "changePercent": -1.55
+      "changePercent": -1.89
     },
     {
       "symbol": "BBDC4",
       "name": "Bradesco",
-      "price": 14.7,
+      "price": 14.6,
       "currency": "BRL",
-      "changePercent": -1.47
+      "changePercent": -2.14
     },
     {
       "symbol": "ABEV3",
       "name": "Ambev",
-      "price": 15.77,
+      "price": 15.89,
       "currency": "BRL",
-      "changePercent": -0.82
+      "changePercent": -0.06
     },
     {
       "symbol": "B3SA3",
       "name": "B3",
-      "price": 16.24,
+      "price": 16.02,
       "currency": "BRL",
-      "changePercent": -0.43
+      "changePercent": -1.78
     },
     {
       "symbol": "WEGE3",
       "name": "WEG",
-      "price": 49.13,
+      "price": 48.91,
       "currency": "BRL",
-      "changePercent": 1.03
+      "changePercent": 0.58
     },
     {
       "symbol": "BBAS3",
       "name": "Banco do Brasil",
-      "price": 16.1,
+      "price": 15.86,
       "currency": "BRL",
-      "changePercent": -1.35
+      "changePercent": -2.82
     },
     {
       "symbol": "ITSA4",
       "name": "Itaúsa",
-      "price": 13.47,
+      "price": 13.4,
       "currency": "BRL",
-      "changePercent": -1.17
+      "changePercent": -1.69
     },
     {
       "symbol": "MGLU3",
       "name": "Magazine Luiza",
-      "price": 10.26,
+      "price": 9.59,
       "currency": "BRL",
-      "changePercent": -4.11
+      "changePercent": -10.37
     },
     {
       "symbol": "PETR3",
       "name": "Petrobras ON",
-      "price": 46.33,
+      "price": 46.68,
       "currency": "BRL",
-      "changePercent": -1.72
+      "changePercent": -0.98
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1796419710549,
+  "updatedAt": 1796426806314,
   "quotes": [
     {
       "symbol": "^BVSP",
       "name": "Ibovespa",
-      "price": 170274.3,
+      "price": 170284.48,
       "currency": "BRL",
       "changePercent": -0.25
     },

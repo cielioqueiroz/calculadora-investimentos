@@ -1,89 +1,89 @@
 {
-  "updatedAt": 1797969263235,
+  "updatedAt": 1797975526632,
   "quotes": [
     {
       "symbol": "^BVSP",
       "name": "Ibovespa",
-      "price": 165504.6,
+      "price": 165944.88,
       "currency": "BRL",
-      "changePercent": -1.13
+      "changePercent": -0.86
     },
     {
       "symbol": "PETR4",
       "name": "Petrobras",
-      "price": 40.63,
+      "price": 40.8,
       "currency": "BRL",
-      "changePercent": -2.26
+      "changePercent": -1.85
     },
     {
       "symbol": "VALE3",
       "name": "Vale",
-      "price": 54.81,
+      "price": 54.94,
       "currency": "BRL",
-      "changePercent": -1.69
+      "changePercent": -1.45
     },
     {
       "symbol": "ITUB4",
       "name": "Itaú",
-      "price": 38.69,
-      "currency": "BRL",
-      "changePercent": -1.23
-    },
-    {
-      "symbol": "BBDC4",
-      "name": "Bradesco",
-      "price": 14.03,
-      "currency": "BRL",
-      "changePercent": -1.2
-    },
-    {
-      "symbol": "ABEV3",
-      "name": "Ambev",
-      "price": 14.96,
-      "currency": "BRL",
-      "changePercent": -0.53
-    },
-    {
-      "symbol": "B3SA3",
-      "name": "B3",
-      "price": 15.26,
-      "currency": "BRL",
-      "changePercent": -0.91
-    },
-    {
-      "symbol": "WEGE3",
-      "name": "WEG",
-      "price": 46.74,
-      "currency": "BRL",
-      "changePercent": -1.89
-    },
-    {
-      "symbol": "BBAS3",
-      "name": "Banco do Brasil",
-      "price": 14.55,
-      "currency": "BRL",
-      "changePercent": -2.55
-    },
-    {
-      "symbol": "ITSA4",
-      "name": "Itaúsa",
-      "price": 12.67,
-      "currency": "BRL",
-      "changePercent": -1.71
-    },
-    {
-      "symbol": "MGLU3",
-      "name": "Magazine Luiza",
-      "price": 8.76,
+      "price": 38.86,
       "currency": "BRL",
       "changePercent": -0.79
     },
     {
+      "symbol": "BBDC4",
+      "name": "Bradesco",
+      "price": 14.06,
+      "currency": "BRL",
+      "changePercent": -0.99
+    },
+    {
+      "symbol": "ABEV3",
+      "name": "Ambev",
+      "price": 14.89,
+      "currency": "BRL",
+      "changePercent": -1
+    },
+    {
+      "symbol": "B3SA3",
+      "name": "B3",
+      "price": 15.31,
+      "currency": "BRL",
+      "changePercent": -0.58
+    },
+    {
+      "symbol": "WEGE3",
+      "name": "WEG",
+      "price": 46.93,
+      "currency": "BRL",
+      "changePercent": -1.49
+    },
+    {
+      "symbol": "BBAS3",
+      "name": "Banco do Brasil",
+      "price": 14.5,
+      "currency": "BRL",
+      "changePercent": -2.88
+    },
+    {
+      "symbol": "ITSA4",
+      "name": "Itaúsa",
+      "price": 12.7,
+      "currency": "BRL",
+      "changePercent": -1.47
+    },
+    {
+      "symbol": "MGLU3",
+      "name": "Magazine Luiza",
+      "price": 8.68,
+      "currency": "BRL",
+      "changePercent": -1.7
+    },
+    {
       "symbol": "PETR3",
       "name": "Petrobras ON",
-      "price": 46.09,
+      "price": 46.25,
       "currency": "BRL",
-      "changePercent": -1.52
+      "changePercent": -1.18
     }
   ]
 }
